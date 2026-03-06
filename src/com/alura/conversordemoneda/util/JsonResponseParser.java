@@ -1,4 +1,4 @@
 package com.alura.conversordemoneda.util;
 
-public class JsonParserUtil {
+public class JsonResponseParser {
 }
